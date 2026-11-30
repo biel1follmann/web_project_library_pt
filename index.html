@@ -272,7 +272,7 @@
           </ul>
         </section>
         <footer class="footer" id="contacts">
-          <wrapper class="footer__columns">
+          <div class="footer__columns">
             <div class="footer__column footer__logo">
               <img
                 src="./images/logo_white.svg"
@@ -282,35 +282,40 @@
             </div>
             <div class="footer__column footer__column_content_hours">
               <p class="footer__column-heading">Horário de funcionamento</p>
-              <li class="footer__list">
-                <ol class="footer__list-item">
-                  Dias úteis: 9h - 20h
-                </ol>
-                <ol class="footer__list-item">
-                  Finais de semana: 10h às 18h
-                </ol>
-              </li>
+              <ol class="footer__list">
+                <li class="footer__list-item">
+                  <a href="#" class="footer__column-link"
+                    >Dias úteis: 9h - 20h</a
+                  >
+                </li>
+                <li class="footer__list-item">
+                  <a href="#" class="footer__column-link"
+                    >Finais de semana: 10h às 18h</a
+                  >
+                </li>
+              </ol>
             </div>
             <div class="footer__column footer__column_content_social">
               <p class="footer__column-heading">Redes sociais</p>
-              <li class="footer__list">
-                <ol class="footer__list-item">
+              <ol class="footer__list">
+                <li class="footer__list-item">
                   <img
                     src="./images/facebook_white.svg"
                     alt="facebook icon"
                     class="footer__social-icon"
-                  />Facebook
-                </ol>
-                <ol class="footer__list-item">
+                  /><a href="#" class="footer__column-link">Facebook</a>
+                </li>
+                <li class="footer__list-item">
                   <img
                     src="./images/instagram_white.svg"
                     alt="instagram icon"
                     class="footer__social-icon"
-                  />Instagram
-                </ol>
-              </li>
+                  />
+                  <a href="#" class="footer__column-link">Instagram</a>
+                </li>
+              </ol>
             </div>
-          </wrapper>
+          </div>
           <p class="footer__copyright">
             &copy; 2026 Gabriel Mendes Freitas Follmann
           </p>
