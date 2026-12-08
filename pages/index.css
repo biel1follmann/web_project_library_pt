@@ -1,0 +1,14 @@
+body {
+  font-family: "Inter", Arial, sans-serif;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Noto Serif", "Times New Roman", serif;
+}
+
+.page {
+  min-width: 1100px;
+  max-width: 1600px;
+}
